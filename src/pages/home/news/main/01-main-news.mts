@@ -1,6 +1,7 @@
 import type { NewsEntry } from "../_types.mts";
 
 const mainNews: NewsEntry[] = [
+  { date: "Nov 2026", text: "Hyunjong is the 2026 Google PhD Fellow!"},
   { date: "Oct 2026", text: "Jaeho will serve as a senior AC for ICML, starting 2027."},
   { date: "Oct 2026", text: "Taesun is selected as a Top Reviewer at NeurIPS 2026." },
   { date: "Oct 2026", text: "Jaeho is selected as a Top AC at NeurIPS 2026, in streak from 2025." },
